@@ -1,10 +1,5 @@
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/speedtest/speedtest" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
 <div id="speedtest-tab"></div>
-<h2><i class="fa fa-gauge-high"></i> <span data-i18n="speedtest.speedtest"></span></h2>
+<h2><span data-i18n="speedtest.speedtest"></span></h2>
 <div id="speedtest-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
 <script>

@@ -1,4 +1,3 @@
-icon: fa-gauge-high
 client_tabs:
     speedtest-tab:
         view: speedtest_tab
